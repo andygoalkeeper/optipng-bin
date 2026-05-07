@@ -18,7 +18,7 @@
 		"index.js",
 		"cli.js",
 		"lib",
-		"vendor/source"
+		"vendor"
 	],
 	"keywords": [
 		"imagemin",
